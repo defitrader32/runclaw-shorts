@@ -1,0 +1,9 @@
+node_modules/
+out/
+*.pkl
+client_secrets.json
+youtube_token.pkl
+upload_log.json
+scheduler.log
+scheduler.error.log
+.DS_Store

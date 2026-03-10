@@ -1,0 +1,27 @@
+{
+  "name": "runclaw-shorts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx remotion studio src/index.ts",
+    "render:deploy": "npx remotion render src/index.ts DeployShort out/deploy-short.mp4",
+    "render:privacy": "npx remotion render src/index.ts PrivacyShort out/privacy-short.mp4",
+    "render:transformation": "npx remotion render src/index.ts TransformationShort out/transformation-short.mp4",
+    "render:all": "npm run render:deploy && npm run render:privacy && npm run render:transformation"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/captions": "4.0.434",
+    "@remotion/cli": "4.0.434",
+    "@remotion/google-fonts": "4.0.434",
+    "@remotion/media": "4.0.434",
+    "@remotion/transitions": "4.0.434",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.434"
+  }
+}
